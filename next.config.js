@@ -66,25 +66,33 @@ module.exports = () => {
       dirs: ['app', 'components', 'layouts', 'scripts'],
     },
     images: {
-      remotePatterns: [
-        {
-          protocol: 'https',
-          hostname: 'picsum.photos',
-        },
-        {
-          protocol: 'https',
-          hostname: 'avatars.githubusercontent.com',
-        },
-        {
-          protocol: 'https',
-          hostname: 'pbs.twimg.com',
-        },
-        {
-          protocol: 'https',
-          hostname: 'i.scdn.co',
-        },
-      ],
+  remotePatterns: [
+    {
+      protocol: 'https',
+      hostname: 'picsum.photos',
     },
+    {
+      protocol: 'https',
+      hostname: 'avatars.githubusercontent.com',
+    },
+    {
+      protocol: 'https',
+      hostname: 'pbs.twimg.com',
+    },
+    {
+      protocol: 'https',
+      hostname: 'i.scdn.co',
+    },
+    {
+      protocol: 'https',
+      hostname: 'vercel-portfolio-git-main-muhammad-rafehs-projects.vercel.app',
+    },
+    {
+      protocol: 'https',
+      hostname: 'www.upwork.com',
+    },
+  ],
+},
     async headers() {
       return [
         {

@@ -56,67 +56,93 @@ export interface Skill {
 }
 
 export let projectsData: Project[] = [
-
   {
     type: 'work',
-    title: 'FlowPandas',
-    description: 'FlowPandas is an AI BI analyst microservice that allows users to interact with their reports through a chat interface to generate BI insights. The microservice provides text explanations, tables of the data, and visualizations. It connects to an API that supplies JSON data for analysis.',
-    imgSrc: '/static/images/projects/7.jpg',
-    builtWith: ['Redis Stack', 'OpenAI GPT-3.5', 'FastAPI', 'Pandas', 'PandasAI', 'Langchain'],
-  },
-  {
-    type: 'work',
-    title: 'Quality AI',
-    description: 'A full-stack web application assists quality auditors by analyzing support agent calls. It uses the Whisper ASR model to transcribe calls, detects silence gaps, and performs text analysis to flag inappropriate language. The Mistral LLM summarizes calls and evaluates them against predefined criteria to generate a call score. The app integrates with ticketing systems like Zendesk and TeamSupport for real-time ticket updates and supports real-time processing and analysis with deployed ASR and LLM models.',
-    imgSrc: '/static/images/projects/1.jpg',
-    builtWith: ['Mistral LLM', 'Whisper ASR', 'VLLM', 'Sveltekit', 'FastAPI', 'Docker', 'Postgres', 'AWS', 'GitHub', 'NGINX', 'Prisma', 'Tailwind'],
-  },
-  {
-    type: 'work',
-    title: 'AI Support Helper',
-    description: 'AI Support Helper is a microservice integrated with the Teamsupport ticketing system to track new tickets created by clients. It generates possible fixes for tickets and provides outage notifications if a matching outage article is found. The microservice searches for ticket information in a vector database that is updated periodically to ensure its knowledge remains current.',
-    imgSrc: '/static/images/projects/2.jpg',
-    builtWith: ['OpenAI', 'Teamsupport API', 'MySQL', 'Pinecone', 'FastAPI', 'Docker', 'AWS', 'Langchain'],
-  },
-  {
-    type: 'work',
-    title: 'DocChat',
-    description: 'DocChat is a Retrieval-Augmented Generation (RAG) microservice that enables users to interact with documentation. It keeps track of all the content within PDF pages, including text, page numbers, images, categories, and subcategories. This microservice allows for efficient and accurate information retrieval during chats with documentation.',
-    imgSrc: '/static/images/projects/3.jpg',
-    builtWith: ['OpenAI', 'Pinecone', 'FastAPI', 'Docker', 'AWS S3', 'Langchain'],
+    title: 'Tapp Event Solutions',
+    description:
+      'A full-stack event management platform that streamlines event operations, attendee management, payments, and real-time communication. Built a scalable application with secure authentication, role-based access, live notifications, and cross-platform support for web and desktop users.',
+    imgSrc: 'https://vercel-portfolio-git-main-muhammad-rafehs-projects.vercel.app/img/6.webp',
+    builtWith: [
+      'Ruby on Rails',
+      'React',
+      'Next.js',
+      'Electron',
+      'PostgreSQL',
+      'Tailwind CSS',
+      'Devise',
+      'JWT',
+      'WebSockets',
+      'REST API',
+      'OAuth',
+      'Jest',
+      'Cypress'
+    ],
   },
   {
     type: 'work',
-    title: 'Backlog Classifier',
-    description: 'Backlog Classifier is a tool designed to organize backlog tickets by classifying them into clusters based on their embeddings. It then generates a title for each cluster using a Large Language Model (LLM), streamlining the management and prioritization of tickets.',
-    imgSrc: '/static/images/projects/4.jpg',
-    builtWith: ['OpenAI GPT-3.5', 'OpenAI Ada', 'FastAPI', 'PyTorch', 'Pandas'],
+    title: 'VitaCare Self Billing',
+    description:
+      'A role-based self-billing and invoice management platform that simplifies invoice creation, VAT calculations, and financial workflows. Developed secure dashboards for suppliers, administrators, and clients with an intuitive interface for efficient billing operations.',
+    imgSrc: 'https://vercel-portfolio-git-main-muhammad-rafehs-projects.vercel.app/img/9.webp',
+    builtWith: [
+      'Ruby on Rails',
+      'PostgreSQL',
+      'Trestle',
+      'Bootstrap',
+      'JavaScript',
+      'HTML',
+      'CSS'
+    ],
   },
   {
     type: 'work',
-    title: 'Tendering App',
-    description: 'Tendering App is a full-stack application designed to facilitate the tendering process. It allows contractors, consultants, and suppliers to apply to clients\' tenders, which can then be managed by software admins. The app includes an admin page to control all aspects of the application, ensuring efficient and streamlined tender management.',
-    imgSrc: '/static/images/projects/5.jpg',
-    builtWith: ['Next.js', 'Postgres', 'AWS S3', 'Prisma', 'Tailwind'],
+    title: 'EyeOnKiosk Pro',
+    description:
+      'A cross-platform Electron desktop application for digital signage and kiosk deployments. Developed multi-screen management, kiosk mode, gesture navigation, auto-start, automatic updates, and remote configuration for Windows, macOS, and Linux.',
+    imgSrc: 'https://vercel-portfolio-git-main-muhammad-rafehs-projects.vercel.app/img/8.webp',
+    builtWith: [
+      'Electron',
+      'React',
+      'TypeScript',
+      'Node.js',
+      'Electron Builder',
+      'IPC',
+      'Auto Updater',
+      'Cross-Platform Development'
+    ],
   },
   {
-    type: 'self',
-    title: 'Personal website',
-    imgSrc: '/static/images/projects/6.jpg',
-    repo: 'andrewsam.xyz',
-    url: 'https://andrewsam.xyz',
-    builtWith: ['Next.js', 'Tailwind', 'Typescript', 'Prisma', 'Umami'],
-  },
-  {
-    type: 'self',
-    title: 'AI Voice Assistant',
-    imgSrc: '/static/images/projects/7.jpg',
-    builtWith: ['OpenAI', 'Langchain', 'Deepgram', 'FastAPI', 'Docker', 'Oracle Cloud', 'LiveKit Agents', 'Pinecone', 'Next.js', 'Postgres', 'WebRTC', 'NGINX'],
-    description: "The AI Voice Assistant is a full-stack application designed to facilitate seamless customer interactions through voice commands. It leverages WebRTC to handle reservations, communicate with external APIs for information retrieval, and interact with the backend to manage reservations, including submissions, inquiries, and cancellations. Additionally, the project features a second voice assistant based on Retrieval-Augmented Generation (RAG), allowing users to upload PDF or DOCX files and engage in voice-based conversations to query the document's content.",
-    repo: 'VoiceAssistant-Backend',
-    url:'https://rtc.andrewsam.xyz/'
-  }
-  
+  type: 'work',
+  title: 'Wegether Travel',
+  description:
+    'A full-stack travel marketplace connecting travelers with verified local guides. Built cross-platform mobile applications and a web platform with trip planning, bookings, real-time messaging, guide dashboards, and scalable APIs to deliver a seamless travel experience.',
+  imgSrc: 'https://www.upwork.com/att/download/portfolio/persons/uid/1421084363291484160/profile/projects/files/44708ad2-251e-4554-be19-98e387d55c98',
+  builtWith: [
+    'Ruby on Rails',
+    'React Native',
+    'React',
+    'PostgreSQL',
+    'REST API',
+    'WebSockets',
+    'Redux',
+    'JavaScript'
+  ],
+},
+{
+  type: 'work',
+  title: 'SpareTool',
+  description:
+    'A modern tool-sharing marketplace that enables users to rent and list tools with ease. Developed a responsive platform featuring advanced search, listings, user profiles, and rental workflows for a smooth peer-to-peer sharing experience.',
+  imgSrc: 'https://vercel-portfolio-git-main-muhammad-rafehs-projects.vercel.app/img/10.webp',
+  builtWith: [
+    'Next.js',
+    'React',
+    'Tailwind CSS',
+    'Banuba API',
+    'JavaScript',
+    'REST API'
+  ],
+},
 ];
 
 export let experienceData: Company[] = [

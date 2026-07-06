@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "start": "next dev",
-    "dev": "prisma generate && cross-env INIT_CWD=$PWD next dev",
-    "build": "prisma generate && prisma db push && cross-env INIT_CWD=$PWD next build && cross-env NODE_OPTIONS='--experimental-json-modules' node ./scripts/postbuild.mjs",
+    "dev": "prisma generate && next dev",
+    "build": "prisma generate && prisma db push && next build && cross-env NODE_OPTIONS=--experimental-json-modules node ./scripts/postbuild.mjs",
     "serve": "next start",
     "analyze": "cross-env ANALYZE=true next build",
     "lint": "next lint --fix --dir pages --dir app --dir components --dir lib --dir layouts --dir scripts",

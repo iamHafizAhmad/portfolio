@@ -41,9 +41,10 @@ This is a Next.js 14 personal blog using the App Router with React Server Compon
 ### Directory Structure
 
 - `app/` - Next.js App Router pages
-  - `(landing)/` - Main public routes (blog, about, projects, resume, tags)
-  - `api/` - API routes (auth, blog likes, email, github, spotify, views)
+  - `(landing)/` - Main public routes: `blog`, `about`, `projects`, `resume`, `tags`, `auth` (sign-in/register/verify)
+  - `bits/` - Standalone route outside the landing group
   - `x/` - Protected/experimental section
+  - `api/` - API routes (auth, blog likes, github, newsletter, spotify, views, tools)
 - `components/` - React components including ShadCN UI components
 - `data/` - Site configuration and MDX content
   - `siteMetadata.js` - Main site configuration
@@ -54,8 +55,19 @@ This is a Next.js 14 personal blog using the App Router with React Server Compon
 - `layouts/` - Page layout templates for posts and author pages
   - `PostLayout.tsx`, `PostSimple.tsx`, `PostBanner.tsx` - Blog post layouts
   - `ListLayout.tsx`, `ListLayoutWithTags.tsx` - Blog listing layouts
-- `lib/` - Utilities, hooks, and validation schemas
+- `lib/` - Utilities, hooks, and validation schemas (`lib/prisma.ts` exports the Prisma client singleton)
 - `prisma/schema.prisma` - Database schema (MongoDB)
+
+### Auth Architecture
+
+Auth.js config is split in two, which matters when editing auth behavior:
+- `auth.config.ts` - edge-compatible config object only (providers, pages, callbacks) — no Prisma adapter, since it must run in the `middleware.ts` edge runtime.
+- `auth.ts` - full `NextAuth()` instance built from `auth.config.ts`, used in server components/route handlers (adds the Prisma adapter).
+- `middleware.ts` - route gating via three explicit path lists (`publicPages`, `authPages`, `protectedPages`) matched with a regex helper, not Next's built-in matcher alone. When adding a new route under `x/`, `settings`, `admin`, `ai`, or `apps`, it's already covered by the `protectedPages` wildcard; new public top-level routes must be added to `publicPages` explicitly or they'll be redirected to `/auth`.
+
+### Data Model (Prisma / MongoDB)
+
+Blog content is dual-stored: Contentlayer/MDX is the source of truth for post body and frontmatter, while Prisma's `Blog` model tracks mutable/relational data (`views`, `likes`, `comments`, `tags`) keyed by `slug`. Other models: `User`/`Account`/`Session`/`Authenticator` (Auth.js), `GuestUser` + `BlogLike` (anonymous like tracking by IP), `Tag`, `Comment`, `Page` (per-page view counts by `PageType`), `Message` (contact form submissions).
 
 ### Content System
 
@@ -81,7 +93,7 @@ contentlayer/generated -> .contentlayer/generated
 ### Environment Variables
 
 Required for full functionality (see `.env.example`):
-- `DATABASE_URL` - MongoDB connection string
+- `MONGODB_URI` - MongoDB connection string
 - `NEXTAUTH_URL`, `NEXTAUTH_SECRET` - Auth configuration
 - OAuth providers: `GOOGLE_CLIENT_*`, `GITHUB_CLIENT_*`
 - `UPSTASH_REDIS_*` - Rate limiting
@@ -96,3 +108,12 @@ Required for full functionality (see `.env.example`):
 - **Spotify** API for now-playing widget
 - **GitHub** API for contribution data
 - **Resend** for transactional emails
+
+### Content Security Policy
+
+`next.config.js` sets a strict CSP via `securityHeaders`. Adding a new third-party script/embed/iframe (analytics, comments widget, etc.) requires adding its origin to the relevant directive (`script-src`, `frame-src`, etc.) or it will be silently blocked in the browser, not at build time.
+
+### Notes
+
+- No automated test suite is configured in this repo (no test script/framework in `package.json`).
+- `husky` + `lint-staged` run on pre-commit (`eslint --fix` then `prettier --write` on staged files) — installed via the `prepare` script.

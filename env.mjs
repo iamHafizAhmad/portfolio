@@ -8,7 +8,7 @@ export const env = createEnv({
     NODE_ENV: z.string().refine((value) => ["development", "production"].includes(value), {
       message: "NODE_ENV must be 'development' or 'production'",
     }),
-    DATABASE_URL: z.string().url().optional(),
+    MONGODB_URI: z.string().url().optional(),
     ADMIN_EMAIL: z.string().email().optional(),
     ADMIN_PASSWORD: z.string().min(1).optional(),
     GOOGLE_CLIENT_ID: z.string().optional(),
@@ -41,7 +41,7 @@ export const env = createEnv({
     NEXTAUTH_URL: process.env.NEXTAUTH_URL,
     NEXTAUTH_SECRET: process.env.NEXTAUTH_SECRET,
     NODE_ENV: process.env.NODE_ENV,
-    DATABASE_URL: process.env.DATABASE_URL,
+    MONGODB_URI: process.env.MONGODB_URI,
     ADMIN_EMAIL: process.env.ADMIN_EMAIL,
     ADMIN_PASSWORD: process.env.ADMIN_PASSWORD,
     GOOGLE_CLIENT_ID: process.env.GOOGLE_CLIENT_ID,
