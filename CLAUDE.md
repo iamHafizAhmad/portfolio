@@ -93,7 +93,7 @@ contentlayer/generated -> .contentlayer/generated
 ### Environment Variables
 
 Required for full functionality (see `.env.example`):
-- `MONGODB_URI` - MongoDB connection string
+- `DATABASE_URL` - MongoDB connection string
 - `NEXTAUTH_URL`, `NEXTAUTH_SECRET` - Auth configuration
 - OAuth providers: `GOOGLE_CLIENT_*`, `GITHUB_CLIENT_*`
 - `UPSTASH_REDIS_*` - Rate limiting
