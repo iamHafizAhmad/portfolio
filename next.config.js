@@ -91,6 +91,14 @@ module.exports = () => {
       protocol: 'https',
       hostname: 'www.upwork.com',
     },
+    {
+      protocol: 'https',
+      hostname: 'media.licdn.com',
+    },
+    {
+      protocol: 'https',
+      hostname: 'upwork-usw2-prod-agora-file-storage.s3.us-west-2.amazonaws.com',
+    },
   ],
 },
     async headers() {

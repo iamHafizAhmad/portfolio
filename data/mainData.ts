@@ -95,11 +95,11 @@ export let projectsData: Project[] = [
     ],
   },
   {
-    type: 'work',
+    type: 'self',
     title: 'EyeOnKiosk Pro',
     description:
       'A cross-platform Electron desktop application for digital signage and kiosk deployments. Developed multi-screen management, kiosk mode, gesture navigation, auto-start, automatic updates, and remote configuration for Windows, macOS, and Linux.',
-    imgSrc: 'https://vercel-portfolio-git-main-muhammad-rafehs-projects.vercel.app/img/8.webp',
+    imgSrc: 'https://upwork-usw2-prod-agora-file-storage.s3.us-west-2.amazonaws.com/profile/portfolio/thumbnail/1c019d95a0d291bf9caff33773cba357?response-content-disposition=inline%3B%20filename%3D%22image_original%22%3B%20filename%2A%3Dutf-8%27%27image_original&X-Amz-Security-Token=IQoJb3JpZ2luX2VjENP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJGMEQCIBTnFPZp%2B1ChPPvbngQWo25of50A89J%2FNcxIHljcAU2FAiAweoIJTnJf%2B2olUkusNTN8RG80Hj3v73VEih2wkCLGYSqbBQic%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDczOTkzOTE3MzgxOSIMTxO7iu%2FMLA7aOwmmKu8EaGs5rMnYnNCAsmJssYbLIih5NwsR46KBKZWlfVSusgIelCPOJKN1QrMABBiX7Edsnr1vdhTVPVYqWMK9nG%2FQ6NdTIWlkf0ij2IMw8Hu3%2Fa8LRfYuh6QMTOmhzzur941%2B9QIDcDm4kRRifi1c4Cw1%2BfUhMFDrixDJVLSVCFLoSmnbF9wSp0QlU1XcRbBYKmr8U4sKIzyqHvpDg5S8XPFz0jop5S8aMVXSNW%2BO6ZElDqUmmfNQd1dM7Vt3XtlncqO%2BdFijjIqYZabdtAWVMlsh8m14eQxGz%2BJPujsoq1bxg9kIp65Y1pO9YSjLcnn4L7fAQFohL%2B1ySyqTnY%2FyS9Tuwjr1NeuqicZWzzqDZCbsck4pFbwBj8RD9ByDHGMleSu45wg09gxa4l3DE6BuhFt%2FibDg3r12BVAgzgp0QvzBJ2o%2FLId1l8PsKP5D5wkkfgQEcVBBtPL0Ln6QUqyfT9f5pw1aLRb6H6xw0tpcZ%2B3cZNiHGJtBHfsTF7RLqWIwVuD%2B62sUmqbX%2B7%2FZi0xHb2rAyWj0dAOsd%2Bx4yLJ5X9HysPQh5VFePizUNB1x0uCqo9hRKE4xk%2B10pox2kn9CyUWxakh%2B8sJlHG4Kdj5RfrZ%2BLq8kreO5uUdDAgGynbWMW0Vo%2BEy9vQgztDs7FLPWkQ8eNhj8gWw1cB90ydklAk2jfi%2FS0pTZBICWm3xSfxqrFimh4lPZSXlPdGCU37QKApgWl8pnG3qp2TFH0HbTn4eXmM4T42v4ccxKRPXyL3TaWe0BCW2mWjY971sUPYTinCbK5kCOIMBmXiThmsfdPVfqFv3adnYv2V%2FrZ%2Ftt2QYTG9Yw3%2Fi90gY6mgGpvm0Ug%2Fjd%2BBcXYBG%2BHlJC07%2BXmSbDHNIkOFmr%2Fsh1wEPXEonOQgpsLZShbkwWtGMVfymI7eBfDAIoeIfKvy16v2873hrxDwnYyOqEZLEMJhIYX22I23Qa7UZ%2FT3N4rby9Y9c51bq5SFVsZw4uxhukfuy%2BP%2FTrZ%2B%2BcoCMeOM5BUkYE0qtQFeWy6QdAOwb7NIMSrGpxy%2Fa3Fl4i&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260709T113850Z&X-Amz-SignedHeaders=host&X-Amz-Expires=1799&X-Amz-Credential=ASIA2YR6PYW5XIPR4SH7%2F20260709%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Signature=c92559b58dab07afa7354221707af81d66b424834b1162a3edb4e7d8947d984b',
     builtWith: [
       'Electron',
       'React',
@@ -116,7 +116,7 @@ export let projectsData: Project[] = [
   title: 'Wegether Travel',
   description:
     'A full-stack travel marketplace connecting travelers with verified local guides. Built cross-platform mobile applications and a web platform with trip planning, bookings, real-time messaging, guide dashboards, and scalable APIs to deliver a seamless travel experience.',
-  imgSrc: 'https://www.upwork.com/att/download/portfolio/persons/uid/1421084363291484160/profile/projects/files/44708ad2-251e-4554-be19-98e387d55c98',
+  imgSrc: '/static/images/projects/wegether-travel.png',
   builtWith: [
     'Ruby on Rails',
     'React Native',
@@ -129,7 +129,7 @@ export let projectsData: Project[] = [
   ],
 },
 {
-  type: 'work',
+  type: 'self',
   title: 'SpareTool',
   description:
     'A modern tool-sharing marketplace that enables users to rent and list tools with ease. Developed a responsive platform featuring advanced search, listings, user profiles, and rental workflows for a smooth peer-to-peer sharing experience.',
@@ -141,6 +141,117 @@ export let projectsData: Project[] = [
     'Banuba API',
     'JavaScript',
     'REST API'
+  ],
+},
+{
+  type: 'work',
+  title: 'Augersoft',
+  description:
+    'A complete website redesign delivering innovative solutions for digital transformation. Built with the MERN stack, featuring a dynamic React interface, Node.js server-side operations, and MongoDB data management, presenting technical information accessibly across devices.',
+  imgSrc: 'https://vercel-portfolio-git-main-muhammad-rafehs-projects.vercel.app/img/2.webp',
+  builtWith: [
+    'React',
+    'Node.js',
+    'MongoDB',
+    'Tailwind CSS',
+    'JavaScript',
+    'REST API'
+  ],
+},
+{
+  type: 'self',
+  title: 'EsimPortal',
+  description:
+    'An eSIM customer portal enabling seamless subscription management and real-time status tracking. Built with React and Ruby on Rails with eSIM Go API integration, allowing customers to subscribe to packages while admins manage packages and monitor visibility.',
+  imgSrc: 'https://vercel-portfolio-git-main-muhammad-rafehs-projects.vercel.app/img/5.webp',
+  builtWith: [
+    'Ruby on Rails',
+    'React',
+    'Trestle',
+    'PostgreSQL',
+    'Bootstrap',
+    'eSIM Go API'
+  ],
+},
+{
+  type: 'work',
+  title: 'RoofFixPro',
+  description:
+    'A trusted roofing solution powered by a Rails-based CMS. Built an admin panel with drag-and-drop content management and site customization, tailored for roofing businesses to showcase projects and update service offerings seamlessly.',
+  imgSrc: 'https://vercel-portfolio-git-main-muhammad-rafehs-projects.vercel.app/img/13.webp',
+  builtWith: [
+    'Ruby on Rails',
+    'Maglev CMS',
+    'Trestle',
+    'PostgreSQL',
+    'Tailwind CSS'
+  ],
+},
+{
+  type: 'work',
+  title: 'SpiChaser',
+  description:
+    'A security surveillance system that autonomously identifies suspicious vehicles through a camera network. Combines a Rails backend with a React Native mobile app, enabling manual vehicle monitoring, real-time alerts, and trusted vehicle record management.',
+  imgSrc: 'https://vercel-portfolio-git-main-muhammad-rafehs-projects.vercel.app/img/7.webp',
+  builtWith: [
+    'Ruby on Rails',
+    'React Native',
+    'Trestle',
+    'PostgreSQL',
+    'Tailwind CSS'
+  ],
+},
+{
+  type: 'work',
+  title: 'NTDC GovPortal',
+  description:
+    'A government employee portal streamlining official tour request submission, tracking, and management. Built with React and Tailwind CSS with a focus on simplicity, responsiveness, and transparent system accountability.',
+  imgSrc: 'https://vercel-portfolio-git-main-muhammad-rafehs-projects.vercel.app/img/11.webp',
+  builtWith: [
+    'React',
+    'Tailwind CSS',
+    'REST API'
+  ],
+},
+{
+  type: 'work',
+  title: 'Saleem',
+  description:
+    'A cross-platform mobile application built with React Native and a Ruby on Rails backend, delivering a smooth mobile experience backed by a secure, scalable API.',
+  imgSrc: 'https://upwork-usw2-prod-agora-file-storage.s3.us-west-2.amazonaws.com/profile/portfolio/thumbnail/cc3dd67be2c280e4bf4ccfb674fa72c9?response-content-disposition=inline%3B%20filename%3D%22image_original%22%3B%20filename%2A%3Dutf-8%27%27image_original&X-Amz-Security-Token=IQoJb3JpZ2luX2VjENP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIHzC1ujsg21fOREQbcLFmAkitLrJ5tHzSLUjbl6rwAyPAiEA9Q9ZEwdw%2FM4tQwMBrrVxK759XskMMOlXp51lyWzyUhIqmwUInP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw3Mzk5MzkxNzM4MTkiDCLLiX4BnKKK6QsDySrvBMEO2BPPoxWVas8D3h9DcuRz42dEJ%2Bv8jYyxmp5IXSZo9lLIt%2BPCe0wp5OyvSunRYwOgdv31%2Fb%2FsYA6U%2BhDqgXfSwqNeSQ0w%2F8WgaJhK3UrTQVVyrPEz0%2FbdveLwha7r%2BeMTEMkRl4p3lgehXhy2fGWDKxa4aRqBWpa7pA9Tg295mX2d4kgaeTg%2Bf%2B0i3QVt3mYKqGq7Jl0qN%2B0C4sFftP8378gA2QmhVG%2FsSqqzWz%2FtR2MysUvaabP1oPWTeD1l9NSjjV9DRohozYevTlNhnJG24Ap9uv%2FjbTZ8PA8Oic83ws4%2BMX%2BLBJ3Su2tAPSMZrFXp0fkq4%2FSUWqlUzhzDjIvCZEQY%2FDm6EP7nRCAuy4WFHkJSOcWNGR%2BniqErqk6UdB6T%2FU7ulpW%2F%2Fy5OGRSbFc2hKHXzZqcasrpHVcwBolMtYJ2IXzwmEaQHbHOCpOIiywQtPdtLpSu32jaDyp9Hlgzp0a76HFZLlWayTkY%2Bb1ZYM3sbsbuNRtYBnYk2bZWKtG3senTxRf4myT%2ByMfqWUyOWGwCd4rmqkeS9XaHpDBlaWA60XvBbwVARmejjrEfAqAKLSOcTANwPPYqfnNH56t23kbcJDFSmN783Zon8w1AdM5tDv1K4VX25qe%2Bb%2FanjuS%2BJEqhOuBTVBcVTEct0LAppSSORH46q%2F%2BfmW9eKtXwfzPT%2BCkqW2Z7bvNbo1057JLdOjdFgV9RiR7CoS3NdujIDp08NKor7i9bnZYWVMoXmQwLEMsaceUfUP3Lbk6irnFl56rGBXJxWMWU1NCF1GCazqKUAUcTzw5if7E7seMtnfPRJKxK5Us4WU4kxFXrtMJyCvtIGOpkBA85LEctVw1O6hzDZ8385anfpV%2FcsPgK4%2FI12W04fgCrcN2zs1UZ%2BLNB%2FZShLCh49WvgSHXK3MrUsHdWGUd%2BwEuMKCSmnE1naO8kG5rsyoF6RMhoTNkxUC3TlQJAr0%2FtHJKyjW3Ac%2FrE3jLyQJpEWtRDsBV7EWYRwWzbMv6o12JhB%2B%2FvlibYDkxf6MVmseu6OdIL941eLAA0r&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260709T114207Z&X-Amz-SignedHeaders=host&X-Amz-Expires=1799&X-Amz-Credential=ASIA2YR6PYW5UNUMKJT7%2F20260709%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Signature=96b0ee989890d18d29617e7faf1a33bef7ca93e81c4cfa9c25a592a1fd36b98a',
+  builtWith: [
+    'Ruby on Rails',
+    'React Native',
+    'PostgreSQL',
+    'REST API'
+  ],
+},
+{
+  type: 'work',
+  title: 'Sumbol',
+  description:
+    'A cross-platform mobile application built with React Native and a Ruby on Rails backend, providing a responsive interface backed by a secure, scalable API.',
+  imgSrc: 'https://upwork-usw2-prod-agora-file-storage.s3.us-west-2.amazonaws.com/profile/portfolio/thumbnail/1c25c1e9f1fd82e2b32afa76b78ae498?response-content-disposition=inline%3B%20filename%3D%22image_original%22%3B%20filename%2A%3Dutf-8%27%27image_original&X-Amz-Security-Token=IQoJb3JpZ2luX2VjENP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJGMEQCIBTnFPZp%2B1ChPPvbngQWo25of50A89J%2FNcxIHljcAU2FAiAweoIJTnJf%2B2olUkusNTN8RG80Hj3v73VEih2wkCLGYSqbBQic%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDczOTkzOTE3MzgxOSIMTxO7iu%2FMLA7aOwmmKu8EaGs5rMnYnNCAsmJssYbLIih5NwsR46KBKZWlfVSusgIelCPOJKN1QrMABBiX7Edsnr1vdhTVPVYqWMK9nG%2FQ6NdTIWlkf0ij2IMw8Hu3%2Fa8LRfYuh6QMTOmhzzur941%2B9QIDcDm4kRRifi1c4Cw1%2BfUhMFDrixDJVLSVCFLoSmnbF9wSp0QlU1XcRbBYKmr8U4sKIzyqHvpDg5S8XPFz0jop5S8aMVXSNW%2BO6ZElDqUmmfNQd1dM7Vt3XtlncqO%2BdFijjIqYZabdtAWVMlsh8m14eQxGz%2BJPujsoq1bxg9kIp65Y1pO9YSjLcnn4L7fAQFohL%2B1ySyqTnY%2FyS9Tuwjr1NeuqicZWzzqDZCbsck4pFbwBj8RD9ByDHGMleSu45wg09gxa4l3DE6BuhFt%2FibDg3r12BVAgzgp0QvzBJ2o%2FLId1l8PsKP5D5wkkfgQEcVBBtPL0Ln6QUqyfT9f5pw1aLRb6H6xw0tpcZ%2B3cZNiHGJtBHfsTF7RLqWIwVuD%2B62sUmqbX%2B7%2FZi0xHb2rAyWj0dAOsd%2Bx4yLJ5X9HysPQh5VFePizUNB1x0uCqo9hRKE4xk%2B10pox2kn9CyUWxakh%2B8sJlHG4Kdj5RfrZ%2BLq8kreO5uUdDAgGynbWMW0Vo%2BEy9vQgztDs7FLPWkQ8eNhj8gWw1cB90ydklAk2jfi%2FS0pTZBICWm3xSfxqrFimh4lPZSXlPdGCU37QKApgWl8pnG3qp2TFH0HbTn4eXmM4T42v4ccxKRPXyL3TaWe0BCW2mWjY971sUPYTinCbK5kCOIMBmXiThmsfdPVfqFv3adnYv2V%2FrZ%2Ftt2QYTG9Yw3%2Fi90gY6mgGpvm0Ug%2Fjd%2BBcXYBG%2BHlJC07%2BXmSbDHNIkOFmr%2Fsh1wEPXEonOQgpsLZShbkwWtGMVfymI7eBfDAIoeIfKvy16v2873hrxDwnYyOqEZLEMJhIYX22I23Qa7UZ%2FT3N4rby9Y9c51bq5SFVsZw4uxhukfuy%2BP%2FTrZ%2B%2BcoCMeOM5BUkYE0qtQFeWy6QdAOwb7NIMSrGpxy%2Fa3Fl4i&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260709T113950Z&X-Amz-SignedHeaders=host&X-Amz-Expires=1799&X-Amz-Credential=ASIA2YR6PYW5XIPR4SH7%2F20260709%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Signature=ccd9eafe8beb4d46c3192f8faed149459fbaf0edde9918c73d870f35b1eb31fc',
+  builtWith: [
+    'Ruby on Rails',
+    'React Native',
+    'PostgreSQL',
+    'REST API'
+  ],
+},
+{
+  type: 'self',
+  title: 'EliteInvoices',
+  description:
+    'A custom Shopify app automating global shipping and invoicing for international merchants and suppliers, with destination-based product pricing, automated bulk order discounts, and instant invoice generation to replace manual supplier billing.',
+  imgSrc: 'https://media.licdn.com/dms/image/v2/D4D22AQEcCv44IMdLgw/feedshare-shrink_800/B4DZzd.civGcAc-/0/1773250660890?e=1785369600&v=beta&t=6pB0QUMFruYZD5ylyIudn6NDDxohJIW0w0B71MicUO4',
+  builtWith: [
+    'Ruby on Rails',
+    'React',
+    'AWS',
+    'RSpec',
+    'Render',
+    'Shopify API'
   ],
 },
 ];

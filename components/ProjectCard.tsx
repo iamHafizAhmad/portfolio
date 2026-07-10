@@ -1,4 +1,6 @@
 'use client'
+import { useEffect, useState } from 'react'
+import { createPortal } from 'react-dom'
 import useSWR from 'swr'
 import type { ProjectCardProps } from '@//types/components'
 import type { GithubRepository } from '@/types/server'
@@ -15,18 +17,67 @@ export function ProjectCard({ project }: ProjectCardProps) {
   const { data } = useSWR(repo ? `/api/github?repo=${repo}` : null, swrFetcher)
   const repository: GithubRepository | undefined = data?.repository
   const href = url || repository?.url
+  const [isPreviewOpen, setIsPreviewOpen] = useState(false)
+  const [mounted, setMounted] = useState(false)
+
+  useEffect(() => {
+    setMounted(true)
+  }, [])
 
   return (
     <Card className="md m-2 max-w-[544px] border-0 p-2 shadow-lg ">
       <div className="flex h-full flex-col overflow-hidden rounded-lg border border-transparent">
-        <Image
-          alt={title}
-          src={imgSrc}
-          className="h-36 object-cover object-center lg:h-60"
-          width={1088}
-          height={612}
-          // objectFit="cover"
-        />
+        <button
+          type="button"
+          aria-label={`View ${title} image`}
+          onClick={() => setIsPreviewOpen(true)}
+          className="group relative h-36 w-full cursor-zoom-in overflow-hidden bg-gray-100 dark:bg-gray-800 lg:h-60"
+        >
+          <Image
+            alt=""
+            aria-hidden="true"
+            src={imgSrc}
+            fill
+            className="scale-110 object-cover object-center blur-2xl"
+          />
+          <Image
+            alt={title}
+            src={imgSrc}
+            fill
+            className="object-contain object-center transition-transform duration-300 group-hover:scale-105"
+          />
+        </button>
+        {mounted &&
+          isPreviewOpen &&
+          createPortal(
+            <div
+              className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-8"
+              onClick={() => setIsPreviewOpen(false)}
+            >
+              <button
+                type="button"
+                aria-label="Close preview"
+                onClick={() => setIsPreviewOpen(false)}
+                className="absolute right-4 top-4 rounded-full bg-white/10 p-2 text-white hover:bg-white/20"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="h-6 w-6">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
+              <div
+                className="relative h-full max-h-[80vh] w-full max-w-3xl"
+                onClick={(e) => e.stopPropagation()}
+              >
+                <Image
+                  alt={title}
+                  src={imgSrc}
+                  fill
+                  className="object-contain object-center drop-shadow-2xl"
+                />
+              </div>
+            </div>,
+            document.body
+          )}
         <div className="flex grow flex-col justify-between space-y-6 p-4 md:p-6">
           <div className="space-y-3">
             <h2 className="text-2xl font-bold leading-8 tracking-tight">
